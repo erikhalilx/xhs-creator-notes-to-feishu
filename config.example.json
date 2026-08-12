@@ -1,0 +1,8 @@
+{
+  "task_space": "xhs-creator-export",
+  "spreadsheet_url": "https://your-tenant.feishu.cn/sheets/REPLACE_WITH_TOKEN",
+  "run_root": "~/.local/share/xhs-creator-notes-to-feishu/runs",
+  "account_name": "",
+  "start_date": "",
+  "end_date": ""
+}

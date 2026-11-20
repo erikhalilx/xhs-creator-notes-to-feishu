@@ -1,5 +1,7 @@
 # xhs-creator-notes-to-feishu
 
+一款面向 WorkBuddy 的小红书笔记归档 Skill，适用于将本人或授权账号的图文笔记自动采集并增量同步至飞书表格。通过创作后台人工登录、低频只读采集，降低爬虫式访问触发平台风控的风险。主要支持 macOS/Linux 环境。
+
 将本人或已获授权的小红书创作服务平台图文笔记，以只读方式采集到本地，并增量同步到飞书/Lark **普通表格（Sheets，不是 Bitable）**。
 
 > 当前版本主要面向 **WorkBuddy Agent** 设计和验证。`SKILL.md`、工具调用约束、ego-browser task space 交接及执行确认流程均以 WorkBuddy 为主要运行环境；其他 Agent 可参考脚本使用，但尚未完成同等程度的兼容性验证。
